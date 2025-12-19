@@ -1,0 +1,96 @@
+body {
+  background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw);
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.net h1 {
+  color: red;
+  font-size: 50px;
+  margin-left: 200px;
+  font-style: italic;
+}
+.main {
+  margin: 30px auto;
+  background-color: rgba(25, 24, 24, 0.819);
+  width: 500px;
+  height: 700px;
+  padding-top: 30px;
+  padding-left: 70px;
+  border-radius: 10px;
+}
+.main h1 {
+  color: white;
+  font-size: 40px;
+}
+.main input {
+  width: 400px;
+  height: 50px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.041);
+  border: none;
+  border: 1px solid rgba(255, 255, 255, 0.238);
+  margin-bottom: 20px;
+}
+.main input ::placeholder {
+  color: rgba(255, 255, 255, 0.26);
+  font-size: 20px;
+  padding-left: 100px;
+}
+.btn1 button {
+  width: 400px;
+  height: 50px;
+  background-color: red;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 20px;
+}
+.main h3 {
+  margin-left: 180px;
+  color: rgba(255, 255, 255, 0.304);
+}
+.btn2 button {
+  width: 400px;
+  height: 50px;
+  background-color: #ffffff6a;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 20px;
+}
+.a1 a {
+  margin-top: 20px;
+  margin-left: 140px;
+  color: white;
+  font-size: 20px;
+}
+.chek {
+  display: flex;
+  align-items: center;
+}
+.chek input {
+  width: 20px;
+  height: 20px;
+}
+.chek h4 {
+  margin-top: 10px;
+  color: white;
+  font-size: 20px;
+}
+.main h5 {
+  color: rgba(255, 255, 255, 0.619);
+  font-size: 20px;
+  font-weight: 100;
+}
+.main h5 a {
+  color: rgba(255, 255, 255, 0.619);
+  font-size: 23px;
+  font-weight: 300;
+}
+.main p {
+  color: rgba(255, 255, 255, 0.449);
+  font-size: 17px;
+}
+.a2 a {
+  color: rgba(68, 68, 218, 0.74);
+}
